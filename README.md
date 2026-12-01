@@ -1,16 +1,21 @@
 ## Hi there 👋
 ## My name is Gerard
 Just coding.
+<br />
 
 ## My values
 서비스 기획부터 완성까지의 경험
+<br />
 원활한 소통 능력
+<br />
 
 ## How i work
 에러 발생시 로그 분석을 통한 해결
+<br />
 팀원, 클라이언트와의 소통 중시
+<br />
 AI를 활용하여 더 나은 방향 탐색(무분별한 AI 사용 지양)
-
+<br />
 
 ## Contacts
 #### E-Mail
